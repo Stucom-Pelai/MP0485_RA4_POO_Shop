@@ -89,8 +89,8 @@ classDiagram
     direction LR
     class Shop{
       -Amount cash
-      -ArrayList~Product~ inventory  
-      -ArrayList~Sale~ sales 
+      -Product[] inventory  
+      -Sale[] sales 
       +main() void
       +loadInventory() void
       +showCash() void
@@ -118,7 +118,7 @@ classDiagram
 
     class Sale{
       -String client
-      -ArrayList~Product~ products  
+      -Product[] products  
       -Amount amount
     }
 
